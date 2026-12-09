@@ -53,8 +53,7 @@ An **Unreal Engine 5.8 (C++)** procedural terrain and voxel world generation pro
 │   └── Genaration/
 │       ├── Genaration.Build.cs
 │       ├── MarchingCubes/          # Marching Cubes lookup tables
-│       ├── TerrainGenerator/       # ATerrainGenerator, FVoxelGenData, AAChunkManager
-│       └── Variant_*/              # UE5 template gameplay variants
+│       └── TerrainGenerator/       # ATerrainGenerator, FVoxelGenData, AAChunkManager
 └── Genaration.uproject             # Unreal Engine project descriptor
 ```
 

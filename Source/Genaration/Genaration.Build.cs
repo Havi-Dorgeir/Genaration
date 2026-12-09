@@ -25,20 +25,7 @@ public class Genaration : ModuleRules
 		PrivateDependencyModuleNames.AddRange(new string[] { });
 
 		PublicIncludePaths.AddRange(new string[] {
-			"Genaration",
-			"Genaration/Variant_Platforming",
-			"Genaration/Variant_Platforming/Animation",
-			"Genaration/Variant_Combat",
-			"Genaration/Variant_Combat/AI",
-			"Genaration/Variant_Combat/Animation",
-			"Genaration/Variant_Combat/Gameplay",
-			"Genaration/Variant_Combat/Interfaces",
-			"Genaration/Variant_Combat/UI",
-			"Genaration/Variant_SideScrolling",
-			"Genaration/Variant_SideScrolling/AI",
-			"Genaration/Variant_SideScrolling/Gameplay",
-			"Genaration/Variant_SideScrolling/Interfaces",
-			"Genaration/Variant_SideScrolling/UI"
+			"Genaration"
 		});
 
 		// Uncomment if you are using Slate UI
