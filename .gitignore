@@ -1,0 +1,48 @@
+# Unreal Engine 5 generated/cached directories
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+Releases/
+Script/
+
+# Local IDE, editor, and agent directories/files
+.vs/
+.vscode/
+.idea/
+.agents/
+*.DotSettings.user
+*.sln
+*.slnx
+*.suo
+*.opensdf
+*.sdf
+*.tmp
+*.mdb
+*.VC.db
+*.VC.opendb
+*.xcodeproj
+*.xcworkspace
+
+# Compiled binaries and debug symbols
+*.dll
+*.exe
+*.pdb
+*.lib
+*.exp
+*.obj
+*.o
+*.a
+*.so
+*.dylib
+*.app
+
+# Crash dumps and logs
+*.log
+*.dmp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
